@@ -1,0 +1,88 @@
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f9fafc;
+  padding: 20px;
+}
+
+.register-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.register-box h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  color: #111;
+}
+
+.register-box p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #666;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #0f62fe;
+}
+
+.btn.w-100 {
+  width: 100%;
+}
+
+.extra-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.extra-text .link {
+  color: #0f62fe;
+  text-decoration: none;
+}
+
+.extra-text .link:hover {
+  text-decoration: underline;
+}
+
+/* Error styles (reuse from Login.css) */
+.input-error {
+  border-color: #e74c3c !important;
+  background: #fff6f6;
+}
+
+.error-text {
+  display: block;
+  font-size: 13px;
+  color: #e74c3c;
+  margin-top: 4px;
+}

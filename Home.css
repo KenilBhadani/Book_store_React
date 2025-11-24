@@ -1,0 +1,156 @@
+/* ---------- HERO SECTION ---------- */
+.hero {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #f7f8fb, #eef2ff);
+}
+
+.hero-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn.primary {
+  background: #0f62fe;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #084bcc;
+}
+
+.btn.secondary {
+  background: white;
+  border: 2px solid #0f62fe;
+  color: #0f62fe;
+}
+
+.btn.secondary:hover {
+  background: #f0f4ff;
+}
+
+.hero-image img {
+  width: 350px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ---------- CATEGORIES ---------- */
+.categories {
+  padding: 50px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.categories h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background: #f5f7ff;
+  padding: 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: #0f62fe;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  background: #e0e7ff;
+}
+
+/* ---------- FEATURED BOOKS ---------- */
+.featured {
+  padding: 50px 20px;
+  background: #f9fafc;
+  text-align: center;
+}
+
+.featured h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.book-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.12);
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.book-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.book-card p {
+  font-size: 16px;
+  color: #0f62fe;
+  font-weight: bold;
+  margin-bottom: 10px;
+}

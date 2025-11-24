@@ -1,0 +1,161 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f7fa;
+  color: #333;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* 🔹 Cart button */
+.btn-cart {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  padding: 8px 16px;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 8px;
+}
+
+.btn-cart:hover {
+  background: #1e3a8a;
+  transform: scale(1.05);
+}
+
+/* 🔴 Logout button */
+.btn-logout {
+  background: #ef4444;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-logout:hover {
+  background: #b91c1c;
+  transform: scale(1.05);
+}
+
+/* ================= SEARCH ================= */
+.search-filter-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+  text-align: center;
+}
+
+.search-box input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  min-width: 280px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #1e3a8a;
+  transform: scale(1.05);
+}
+
+/* ================= BOOKS ================= */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.book {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.book:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.book img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book h3 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+}
+
+.book p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.book .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.book button {
+  margin-top: 10px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.book button:hover {
+  background: #15803d;
+  transform: scale(1.05);
+}

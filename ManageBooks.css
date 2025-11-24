@@ -1,0 +1,191 @@
+/* Back Button Styling */
+.back-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: scale(1.05);
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.back-btn:active {
+  transform: scale(0.95);
+}
+
+
+
+
+/* Container styling */
+
+.p-4 {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Form card */
+form {
+  background: #ffffff;
+  border: 1px solid #e5e7eb; /* Tailwind gray-200 */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Input & Textarea */
+form input,
+form textarea,
+form select {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  width: 100%;
+  transition: border 0.3s, box-shadow 0.3s;
+  font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border-color: #2563eb; /* Tailwind blue-600 */
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.4);
+  outline: none;
+}
+
+/* Submit & Cancel Buttons */
+form button {
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+form button:active {
+  transform: scale(0.97);
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+table th,
+table td {
+  border: 1px solid #e5e7eb;
+  padding: 14px 10px;
+  font-size: 14px;
+}
+
+table th {
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  color: #1f2937; /* Tailwind gray-800 */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+table td {
+  color: #374151; /* Tailwind gray-700 */
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+table tbody tr:hover {
+  background-color: #f3f4f6;
+  transition: background 0.2s ease;
+}
+
+/* Action buttons */
+button.bg-yellow-500 {
+  background-color: #f59e0b; /* amber-500 */
+}
+
+button.bg-yellow-500:hover {
+  background-color: #fbbf24; /* amber-400 */
+}
+
+button.bg-red-600 {
+  background-color: #ef4444; /* red-500 */
+}
+
+button.bg-red-600:hover {
+  background-color: #dc2626; /* red-600 */
+}
+
+/* Image styling */
+td img {
+  border-radius: 8px;
+  object-fit: cover;
+  width: 60px;
+  height: 60px;
+  transition: transform 0.3s ease;
+}
+
+td img:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive table (mobile view) */
+@media (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    margin-bottom: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    font-size: 14px;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    font-weight: 600;
+    text-align: left;
+    color: #4b5563; /* gray-600 */
+  }
+
+  td img {
+    margin: 0 auto 10px auto;
+  }
+}
